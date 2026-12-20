@@ -235,3 +235,11 @@ Optional machine-specific tool paths can be set in the environment or in a local
 - `TEXT_TO_CAD_PYTHON`
 
 See `AGENTS.md` for the agent operating guide and ownership rules.
+
+## License
+
+The [license](LICENSE) permits use, modification, redistribution and commercial
+use subject to its terms, including an exclusion for Anthropic and parties
+defined in Section 2. Using this software as a tool to train a model or policy
+does not by itself put that model or policy under this license. Third-party
+materials retain their own terms.
